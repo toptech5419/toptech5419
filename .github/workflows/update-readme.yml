@@ -1,0 +1,40 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # daily, away from the busy start of the hour
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # newest commit, not the one that started the run
+      - name: Test the script
+        run: python3 -m unittest discover -s scripts
+      - name: Update README
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_readme.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh activity section" README.md
+          git pull --rebase
+          git push
