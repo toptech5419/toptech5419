@@ -1,17 +1,19 @@
 # Temitope Alabi
 
-**Full-stack engineer and AI engineer.** I design, build and run web products from the first sketch to live users, and I put AI in them where it earns its place.
+**Full-stack and AI engineer. Founder of [ApplyWorth](https://www.applyworth.com) and [Prepceed](https://www.prepceed.app).**
 
-I'm the founder of [ApplyWorth](https://www.applyworth.com), which is live, and [Prepceed](https://www.prepceed.app), which I'm building now. I have an MSc in Computer Science (Artificial Intelligence) from the University of Lincoln, and I'm based in the UK.
+I take products from a blank page to production. I've built and launched an AI opportunity platform, a booking and payments system for a paying client, and a bakery management app, working across design, frontend, backend, database and deployment.
+
+My AI work runs from Claude-powered tools in a live product to computer vision research that helps robots find their way. I hold an MSc in Computer Science (Artificial Intelligence) from the University of Lincoln, and I'm based in the UK.
 
 [LinkedIn](https://www.linkedin.com/in/toptech5419/) · [X](https://x.com/Toptech5419) · [Email](mailto:alabitemitope51@gmail.com)
 
-## What I'm building
+## My products
 
-**[ApplyWorth](https://www.applyworth.com)** (founder, live): scholarships, jobs and visa routes in one place, built mainly for Nigerians. It collects new opportunities every night, and its AI tools write applications from the user's own profile and the exact opportunity. Moving everyday AI work from Claude Sonnet to Haiku made each token about 3x cheaper. Designed, built and run by me.<br>
+**[ApplyWorth](https://www.applyworth.com)**: scholarships, jobs and visa routes in one place, built mainly for Nigerians. It collects new opportunities every night, and its AI tools write applications from the user's own profile and the exact opportunity. Moving everyday AI work from Claude Sonnet to Haiku made each token about 3x cheaper. Designed, built and run by me.<br>
 `Next.js` `TypeScript` `Supabase` `Claude API` · [Case study](https://github.com/toptech5419/applyworth-case-study)
 
-**[Prepceed](https://www.prepceed.app)** (founder, in progress): daily practice for job aptitude tests, computer-based tests and interviews, starting with Nigeria. The first version is being built now.<br>
+**[Prepceed](https://www.prepceed.app)**: daily practice for job aptitude tests, computer-based tests and interviews, designed for Nigeria first.<br>
 `Next.js` `TypeScript` `Supabase` `Tailwind CSS`
 
 ## Selected work
