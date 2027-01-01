@@ -49,16 +49,16 @@ My AI work runs from Claude-powered tools in a live product to computer vision r
 ## Latest on GitHub
 
 <!-- activity starts -->
-**1,033 contributions** in the last year, including private work.
+**1,043 contributions** in the last year, including private work.
 
 **Main languages in my public projects:** TypeScript, Python, C++
 
 **Recently updated public projects**
 
+- [HomeBake-Bakery-Management-App---Next.js-15-Supabase](https://github.com/toptech5419/HomeBake-Bakery-Management-App---Next.js-15-Supabase), 31 December 2026
+- [applyworth-case-study](https://github.com/toptech5419/applyworth-case-study), 31 December 2026
 - [cf_ai_job_coach](https://github.com/toptech5419/cf_ai_job_coach), 16 August 2026
 - [benlanry-shop](https://github.com/toptech5419/benlanry-shop), 16 August 2026
-- [HomeBake-Bakery-Management-App---Next.js-15-Supabase](https://github.com/toptech5419/HomeBake-Bakery-Management-App---Next.js-15-Supabase), 16 August 2026
-- [layo-hair-case-study](https://github.com/toptech5419/layo-hair-case-study), 16 August 2026
 
-<sub>This section updates itself every day. Last update: 31 December 2026.</sub>
+<sub>This section updates itself every day. Last update: 1 January 2027.</sub>
 <!-- activity ends -->
